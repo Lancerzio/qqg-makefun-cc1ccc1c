@@ -113,7 +113,7 @@ def frame(bg,i,u):
                 d.arc((bx-rr,by-rr,bx+rr,by+rr),15+u*3,328+u*3,fill=(232,199,178))
     if i == 7:
         stars=[(48,218),(104,168),(152,184),(199,135),(241,169),(285,120),(333,142)]
-        d.line(stars,fill=(168,162,183),width=1)
+        d.line(stars,fill=(168,162,183),width=3)
         for j,(px,py) in enumerate(stars):
             length=5+2*sin(t+j)
             d.polygon([(px,py-length),(px+2,py),(px,py+length),(px-2,py)],fill=(244,232,188))
